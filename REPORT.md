@@ -85,9 +85,14 @@ Opponents used (full text visible): #2, #3, #6.
 - main.py written fresh in this session, revised in 2 separate edit turns
   (added validate() gate check; added no-trailing-newline write + stdout report).
 
-## Repo hygiene
+## Repo hygiene (verified live)
 
 - Files: main.py, README.md (3 live badges + ?ref=h379tqrk), LICENSE (MIT + SPDX),
   prompt.txt, REPORT.md. No kit/, no comp.json, no req.json, no freshness.json.
-- About: homepage https://make.fun/c/u-moni-craft-planet-earth-v2-0-patch-notes-e3b9117c,
-  topic makefun (set via `gh repo edit`, verified via `gh repo view`).
+- GitHub repo created 22:32 WIB 3 Des (after a ~25-min secondary rate-limit
+  wait; first two create attempts refused "too many repositories, too quickly").
+- Push: `main -> main`, commit 6baca8698ff75096fcec6ae4516ad196ee8fbe19
+  (HEAD, verified via `git rev-parse` after push).
+- About (verified via `gh repo view --json homepageUrl,repositoryTopics,name`):
+  homepage https://make.fun/c/u-moni-craft-planet-earth-v2-0-patch-notes-e3b9117c,
+  topics ["makefun"].
